@@ -81,19 +81,19 @@ function Book() {
         <BooksCompleted completed={books} />
       </div>
       <div className="grid grid-cols-3 gap-3">
-        <div className="rounded-card bg-card p-3 text-center shadow-soft">
-          <p className="font-display text-2xl text-card-foreground">{t("of", { count: collected, total: BIRDS.length })}</p>
+        <div className="flex flex-col justify-center rounded-card bg-card p-3 text-center shadow-soft">
+          <p className="font-display text-xl text-card-foreground sm:text-2xl">{t("of", { count: collected, total: BIRDS.length })}</p>
           <p className="text-xs text-muted-foreground">{t("collected")}</p>
           <div role="progressbar" aria-label={t("collectionProgress")} aria-valuemin={0} aria-valuemax={BIRDS.length} aria-valuenow={collected} className="mt-2 h-2 overflow-hidden rounded-full bg-muted">
             <div className="h-full rounded-full bg-primary transition-[width] duration-700" style={{ width: `${(collected / BIRDS.length) * 100}%` }} />
           </div>
         </div>
-        <div className="rounded-card bg-card p-3 text-center shadow-soft">
-          <p className="font-display text-2xl text-card-foreground">{number(total)}</p>
+        <div className="flex flex-col justify-center rounded-card bg-card p-3 text-center shadow-soft">
+          <p className="font-display text-xl text-card-foreground sm:text-2xl">{number(total)}</p>
           <p className="text-xs text-muted-foreground">{t("totalVisits")}</p>
         </div>
-        <div className="rounded-card bg-card p-3 text-center shadow-soft">
-          <p className="font-display text-2xl text-card-foreground">🔥 {number(best)}</p>
+        <div className="flex flex-col justify-center rounded-card bg-card p-3 text-center shadow-soft">
+          <p className="font-display text-xl text-card-foreground sm:text-2xl">🔥 {number(best)}</p>
           <p className="text-xs text-muted-foreground">{t("bestStreak")}</p>
         </div>
       </div>
